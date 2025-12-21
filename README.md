@@ -1,1 +1,1 @@
-# typescript-1-5
+# type-script1
