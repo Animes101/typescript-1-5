@@ -72,18 +72,101 @@
 
 //functions data type
 
-function displayData(a:number,b:number):number{
+// function displayData(a:number,b:number):number{
 
-   return a+b;
-}
-
-
-console.log(displayData(20,30))
+//    return a+b;
+// }
 
 
-const displayArrowData=(a:string, b:string):string=>{
+// console.log(displayData(20,30))
 
-    return `Myname is ${a} ${b}`
-}
 
-console.log(displayArrowData('animes', 'barman'))
+// const displayArrowData=(a:string, b:string):string=>{
+
+//     return `Myname is ${a} ${b}`
+// }
+
+// console.log(displayArrowData('animes', 'barman'))
+
+// const array:number[]=[20,2,0,5,4,0,2,5,4,0,4,5,0];
+
+// const only2: number[]=array.filter((item:number)=> {
+
+//     return item !== 2
+// });
+
+// console.log(only2);
+
+
+//spread operator
+
+// const dost:string[]=['animes', 'akash', 'dulal', 'kartik'];
+// const dost2:string[]=['animes2', 'akash2', 'dulal2']
+
+// const totalFriends:string[]=[...dost, ...dost2]
+
+// console.log(totalFriends);
+
+// const user1:{
+//     name:string;
+//     age:number;
+//     group:string,
+// }={
+//     name:'kamal', 
+//     age:20,
+//     group:'humanitis'
+// }
+// const user2={
+//     ...user1,
+//     name:'jamal',
+//     age:25,
+// }
+
+// console.log(user2)
+
+
+//restoperaton
+
+// const greetFriends=(friend1:string, friend2:string, ...otherFriend:string[]):void=>{
+//     console.log(`hello ${friend1}`);
+//     console.log(`hello ${friend2}`);
+//     console.log(`hello ${otherFriend.join(', ')}`);
+// }
+// console.log(greetFriends('animes', 'akash', 'dulal', 'kartik', 'salim', 'halim'));
+
+
+
+//distructuring
+
+
+// const user={
+//     id:345,
+//     name:'animesh barman',
+//     age:20,
+//     isMarried:false,
+//     constactNumber:{
+//         home:'01723892162',
+//         office:'01304653124'
+//     }
+// }
+
+
+
+// const {id,name,age, isMarried, constactNumber}=user;
+
+
+// console.log(constactNumber.home);
+// console.log(constactNumber.office);
+
+
+
+//array destructring
+
+const myFriends:string[]=['animes', 'akash', 'dulal', 'kartik', 'salim'];
+
+const [friend1, friend2,...otherFriend]=myFriends;
+
+console.log(friend1);
+console.log(friend2);
+console.log(otherFriend);
+
