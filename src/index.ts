@@ -170,3 +170,64 @@ console.log(friend1);
 console.log(friend2);
 console.log(otherFriend);
 
+
+//type alias
+ 
+type student={
+    name:string;
+    age:number;
+    greade:string;
+    address:string;
+}
+
+const student1:student={
+    name:'animes barman',
+    age:22,
+    greade:'A+',
+    address:'Dhaka Bangladesh'
+
+}
+
+const student2:student={
+    name:'monika barman',
+    age:22,
+    greade:'B+',
+    address:'Dhaka Bangladesh'
+
+}        
+
+
+
+
+console.log(student1);
+console.log(student2);
+
+type isAdmin=boolean;
+
+const isAdimn:isAdmin=true;
+
+console.log(isAdimn);
+
+
+type add=(x:number, y:number,z:number)=>number
+
+const add:add = (x,y,z)=>{
+
+    return  x+y+z;
+}
+//union type
+
+type FrontEnd='Junior Developer' | 'Senior Developer';
+
+
+const newDeveloper:FrontEnd='Junior Developer';
+
+type UserRole='Admin' | 'User';
+
+const user:UserRole='Admin';
+
+console.log(newDeveloper)
+
+
+
+

@@ -83,22 +83,37 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // }
 // console.log(greetFriends('animes', 'akash', 'dulal', 'kartik', 'salim', 'halim'));
 //distructuring
-const user = {
-    id: 345,
-    name: 'animesh barman',
-    age: 20,
-    isMarried: false,
-    constactNumber: {
-        home: '01723892162',
-        office: '01304653124'
-    }
-};
-const { id, name, age, isMarried, constactNumber } = user;
-console.log(constactNumber.home);
-console.log(constactNumber.office);
+// const user={
+//     id:345,
+//     name:'animesh barman',
+//     age:20,
+//     isMarried:false,
+//     constactNumber:{
+//         home:'01723892162',
+//         office:'01304653124'
+//     }
+// }
+// const {id,name,age, isMarried, constactNumber}=user;
+// console.log(constactNumber.home);
+// console.log(constactNumber.office);
 //array destructring
 const myFriends = ['animes', 'akash', 'dulal', 'kartik', 'salim'];
 const [friend1, friend2, ...otherFriend] = myFriends;
 console.log(friend1);
 console.log(friend2);
 console.log(otherFriend);
+//type alias
+const student1 = {
+    name: 'animes barman',
+    age: 22,
+    greade: 'A+',
+    address: 'Dhaka Bangladesh'
+};
+const student2 = {
+    name: 'monika barman',
+    age: 22,
+    greade: 'B+',
+    address: 'Dhaka Bangladesh'
+};
+console.log(student1);
+console.log(student2);
