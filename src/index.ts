@@ -162,72 +162,190 @@
 
 //array destructring
 
-const myFriends:string[]=['animes', 'akash', 'dulal', 'kartik', 'salim'];
+// const myFriends:string[]=['animes', 'akash', 'dulal', 'kartik', 'salim'];
 
-const [friend1, friend2,...otherFriend]=myFriends;
+// const [friend1, friend2,...otherFriend]=myFriends;
 
-console.log(friend1);
-console.log(friend2);
-console.log(otherFriend);
+// console.log(friend1);
+// console.log(friend2);
+// console.log(otherFriend);
 
 
-//type alias
+// //type alias
  
-type student={
-    name:string;
-    age:number;
-    greade:string;
-    address:string;
+// type student={
+//     name:string;
+//     age:number;
+//     greade:string;
+//     address:string;
+// }
+
+// const student1:student={
+//     name:'animes barman',
+//     age:22,
+//     greade:'A+',
+//     address:'Dhaka Bangladesh'
+
+// }
+
+// const student2:student={
+//     name:'monika barman',
+//     age:22,
+//     greade:'B+',
+//     address:'Dhaka Bangladesh'
+
+// }        
+
+
+
+
+// console.log(student1);
+// console.log(student2);
+
+// type isAdmin=boolean;
+
+// const isAdimn:isAdmin=true;
+
+// console.log(isAdimn);
+
+
+// type add=(x:number, y:number,z:number)=>number
+
+// const add:add = (x,y,z)=>{
+
+//     return  x+y+z;
+// }
+// //union type
+
+// type FrontEnd='Junior Developer' | 'Senior Developer';
+
+
+// const newDeveloper:FrontEnd='Junior Developer';
+
+// type UserRole='Admin' | 'User';
+// type MoreRole='Manager' | 'Casiar';
+
+// type FinalRole=UserRole| MoreRole;
+
+// const userRole:FinalRole='Manager' 
+
+// console.log(userRole)
+
+
+// const user:UserRole='Admin';
+
+// console.log(newDeveloper)
+
+
+// type FrontDeveloper = {
+//   skill: string[];
+//   designation: 'FrontEnd Developer';
+// };
+
+// type BackendDeveloper = {
+//   skill: string[];
+//   designation: 'Backend Developer';
+// };
+
+// type FullStackDeveloper = {
+//   skill: string[];
+//   designation: 'FrontEnd Developer' | 'Backend Developer' | 'Full Stack Developer';
+// };
+
+// const developer: FullStackDeveloper = {
+//   skill: ['html', 'css', 'javascript', 'express', 'mongodb'],
+//   designation: 'Full Stack Developer',
+// };
+
+
+
+//? 
+
+// const age:number=30;
+
+// if(age>18){
+//     console.log('not adult')
+// }else{
+//     console.log('ádeld')
+    
+
+// }
+
+// //nalish type 
+// const isAuthenticated=null;
+
+
+// const result=isAuthenticated ?? 'guest'  
+
+
+// type User={
+
+//     name:string;
+//     addresh:{
+//         city:string;
+//         road:string;
+//         village?:string;
+//     }
+
+
+
+// }
+
+
+// const animes:User={
+//     name:'animes',
+//     addresh:{
+//         city:'dhaka',
+//         road:'5101',
+        
+//     }
+// }
+
+// const addresh=animes?.addresh?.village ?? 'not addresh';
+
+// console.log(addresh);
+
+
+
+//nullable types
+
+// const searchName=(value:string | null)=>{
+
+//     if(value){
+//         console.log('searchind')
+//     }else{
+//         console.log(' nathing search')
+//     }
+
+// }
+
+
+// searchName('search');
+
+//unKonow type
+
+const getSpeedPerSecend=(value:unknown)=>{
+
+    if(typeof value == 'number'){
+        console.log('number')
+    }else if(typeof value == 'string'){
+        console.log('string value')
+    }else if(typeof value == 'boolean'){
+        console.log('boolean')
+    }
+
 }
 
-const student1:student={
-    name:'animes barman',
-    age:22,
-    greade:'A+',
-    address:'Dhaka Bangladesh'
 
+getSpeedPerSecend(true)
+
+//never type
+
+
+const throwError=(msg:string):never=>{
+
+   throw new Error('error')
 }
 
-const student2:student={
-    name:'monika barman',
-    age:22,
-    greade:'B+',
-    address:'Dhaka Bangladesh'
-
-}        
-
-
-
-
-console.log(student1);
-console.log(student2);
-
-type isAdmin=boolean;
-
-const isAdimn:isAdmin=true;
-
-console.log(isAdimn);
-
-
-type add=(x:number, y:number,z:number)=>number
-
-const add:add = (x,y,z)=>{
-
-    return  x+y+z;
-}
-//union type
-
-type FrontEnd='Junior Developer' | 'Senior Developer';
-
-
-const newDeveloper:FrontEnd='Junior Developer';
-
-type UserRole='Admin' | 'User';
-
-const user:UserRole='Admin';
-
-console.log(newDeveloper)
-
-
-
+throwError('galti sa mistak ')
 
